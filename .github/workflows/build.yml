@@ -4,7 +4,8 @@ name: Build VinylFlow APK
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
 
 jobs:
   build:
@@ -30,7 +31,7 @@ jobs:
         with:
           gradle-version: '8.13'
 
-            - name: Setup Android SDK
+      - name: Setup Android SDK
         uses: android-actions/setup-android@v3
         with:
           packages: 'platform-tools'
