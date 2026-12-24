@@ -17,7 +17,7 @@ jobs:
 
       - name: Extract VinylFlow
         run: |
-          unzip -q VinylFlow_2.1.0_Source.zip -d /tmp/vinylflow
+          unzip -q VinylFlow_2.1_Source.zip -d /tmp/vinylflow
           cp -R /tmp/vinylflow/VinylFlow/. .
 
       - name: Fix Java and Kotlin versions
